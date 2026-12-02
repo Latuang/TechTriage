@@ -1,0 +1,5 @@
+{
+  "route_min_confidence": 0.9,
+  "bm25_min": 2.45,
+  "semantic_min": 0.3
+}

@@ -1,0 +1,136 @@
+question,category,article_id,split
+which wifi am I supposed to use on campus,Wi-Fi,wifi_which_network,train
+what's the difference between Stanford and eduroam and Stanford Visitor,Wi-Fi,wifi_which_network,test
+there are three stanford networks which one should I pick,Wi-Fi,wifi_which_network,train
+should I join eduroam or stanford in my dorm,Wi-Fi,wifi_which_network,train
+"new student, what network do I connect my laptop to",Wi-Fi,wifi_which_network,train
+is Stanford Visitor ok for students to use,Wi-Fi,wifi_which_network,test
+how do I register my new laptop on the stanford network,Wi-Fi,wifi_register_stanford,train
+joined Stanford wifi but the registration page never showed up,Wi-Fi,wifi_register_stanford,test
+new phone needs to get on stanford wifi,Wi-Fi,wifi_register_stanford,train
+it says my device is not registered for use on the Stanford network,Wi-Fi,wifi_register_stanford,train
+where do I register my ipad for wifi,Wi-Fi,wifi_register_stanford,train
+got a new macbook how do I get it online in my dorm,Wi-Fi,wifi_register_stanford,test
+the stanford wifi keeps sending me to a welcome page,Wi-Fi,wifi_register_stanford,train
+how do I log into eduroam,Wi-Fi,wifi_eduroam,train
+eduroam keeps rejecting my sunet password,Wi-Fi,wifi_eduroam,test
+what username do I use for eduroam,Wi-Fi,wifi_eduroam,train
+eduroam says incorrect username or password but it's right,Wi-Fi,wifi_eduroam,train
+how do I set up cardinal key so eduroam connects automatically,Wi-Fi,wifi_eduroam,train
+can I use eduroam when I visit another university,Wi-Fi,wifi_eduroam,test
+my laptop shows a certificate warning when joining eduroam,Wi-Fi,wifi_eduroam_certificate,train
+android phone won't connect to eduroam after an update,Wi-Fi,wifi_eduroam_certificate,test
+should I trust the radius-cert certificate,Wi-Fi,wifi_eduroam_certificate,train
+eduroam stopped working on my samsung phone,Wi-Fi,wifi_eduroam_certificate,train
+certificate not trusted popup on eduroam,Wi-Fi,wifi_eduroam_certificate,train
+my iphone keeps asking me to register again every few days,Wi-Fi,wifi_private_address,train
+how do I turn off private wifi address,Wi-Fi,wifi_private_address,test
+phone was registered but now it says unregistered again,Wi-Fi,wifi_private_address,train
+what is random hardware address on windows and should it be off,Wi-Fi,wifi_private_address,train
+android use device mac setting for stanford wifi,Wi-Fi,wifi_private_address,train
+my mac keeps bringing up the registration page even though I registered,Wi-Fi,wifi_private_address,test
+how do I forget a wifi network on my laptop,Wi-Fi,wifi_forget_rejoin,train
+laptop keeps auto joining the wrong network,Wi-Fi,wifi_forget_rejoin,test
+changed my sunet password and now wifi won't connect,Wi-Fi,wifi_forget_rejoin,train
+how do I make my computer prefer stanford over other networks,Wi-Fi,wifi_forget_rejoin,train
+my phone always picks the wrong wifi first,Wi-Fi,wifi_forget_rejoin,train
+my wifi is super slow and I'm on Stanford Visitor,Wi-Fi,wifi_visitor_slow,train
+can't access library databases on the visitor network,Wi-Fi,wifi_visitor_slow,test
+"searchworks articles won't open from my dorm, I'm on visitor wifi",Wi-Fi,wifi_visitor_slow,train
+why does my connection cap at like 8 mbps,Wi-Fi,wifi_visitor_slow,train
+the visitor wifi keeps logging me out,Wi-Fi,wifi_visitor_slow,train
+my laptop was working on wifi yesterday and now it won't connect at all,Wi-Fi,wifi_stopped_working,train
+wifi stopped working after I updated my phone,Wi-Fi,wifi_stopped_working,test
+computer connected fine last quarter but not anymore,Wi-Fi,wifi_stopped_working,train
+my device used to be on stanford wifi now it can't join,Wi-Fi,wifi_stopped_working,train
+everything was fine until today and now no wifi,Wi-Fi,wifi_stopped_working,train
+wifi keeps dropping in my room,Wi-Fi,wifi_slow_dropping,train
+internet is really laggy on eduroam,Wi-Fi,wifi_slow_dropping,test
+my connection cuts out every few minutes,Wi-Fi,wifi_slow_dropping,train
+slow wifi in my dorm even on stanford network,Wi-Fi,wifi_slow_dropping,train
+zoom keeps freezing because the wifi is bad,Wi-Fi,wifi_slow_dropping,train
+speed test shows really low download on stanford wifi,Wi-Fi,wifi_slow_dropping,test
+how do I connect my ubuntu laptop to wifi,Wi-Fi,wifi_linux,train
+linux laptop can't do the stanford registration page,Wi-Fi,wifi_linux,test
+arch linux wifi setup on campus,Wi-Fi,wifi_linux,train
+which network should a linux computer use,Wi-Fi,wifi_linux,train
+my parents are visiting how do they get wifi,Wi-Fi,wifi_guest_access,train
+can I sponsor a guest wifi account for a friend,Wi-Fi,wifi_guest_access,test
+wifi for guests at my club event,Wi-Fi,wifi_guest_access,train
+how does a visitor from another school get online,Wi-Fi,wifi_guest_access,train
+my friend visiting needs internet for the weekend,Wi-Fi,wifi_guest_access,train
+error says non-routable IP address,Wi-Fi,wifi_registration_errors,train
+registration page says device not approved,Wi-Fi,wifi_registration_errors,test
+I keep getting a non routable ip error on my laptop,Wi-Fi,wifi_registration_errors,train
+what does device not approved mean on stanford wifi,Wi-Fi,wifi_registration_errors,train
+I'm at home and can't open a stanford only website,Wi-Fi,wifi_off_campus,train
+how do I access stanford resources off campus,Wi-Fi,wifi_off_campus,test
+do I need vpn to reach stanford stuff from another university,Wi-Fi,wifi_off_campus,train
+library site says access denied when I'm off campus,Wi-Fi,wifi_off_campus,train
+my xbox connects to wifi but nothing loads,Hardware setup,hw_console_register,train
+how do I get my playstation online in my dorm,Hardware setup,hw_console_register,test
+nintendo switch won't connect to stanford wifi,Hardware setup,hw_console_register,train
+ps5 says connected but no internet,Hardware setup,hw_console_register,train
+how do I register my game console,Hardware setup,hw_console_register,train
+xbox series x setup on campus network,Hardware setup,hw_console_register,test
+my switch can't get past the network test,Hardware setup,hw_console_register,train
+where do I find the mac address on my xbox,Hardware setup,hw_find_mac,train
+how do I find the hardware address of my ps5,Hardware setup,hw_find_mac,test
+what is a mac address and where is it on my switch,Hardware setup,hw_find_mac,train
+the registration tool is asking for a mac address what is that,Hardware setup,hw_find_mac,train
+which mac address do I use wired or wireless,Hardware setup,hw_find_mac,train
+how do I connect my roku to campus wifi,Hardware setup,hw_streaming_tv,train
+my smart tv won't connect to stanford,Hardware setup,hw_streaming_tv,test
+fire tv stick setup in my dorm,Hardware setup,hw_streaming_tv,train
+apple tv can't join the network,Hardware setup,hw_streaming_tv,train
+how do I get a chromecast working on campus,Hardware setup,hw_streaming_tv,train
+how can I set up my alexa in my dorm,Hardware setup,hw_smart_speaker,train
+my echo dot won't connect to wifi,Hardware setup,hw_smart_speaker,test
+google home can't connect to stanford network,Hardware setup,hw_smart_speaker,train
+how do I register my smart speaker,Hardware setup,hw_smart_speaker,train
+my amazon echo setup keeps failing,Hardware setup,hw_smart_speaker,train
+how do I use the ethernet port in my room,Hardware setup,hw_ethernet,train
+I have a usb c ethernet adapter how do I register it,Hardware setup,hw_ethernet,test
+can I plug my console into the wall with a cable,Hardware setup,hw_ethernet,train
+"my macbook needs a dongle for ethernet, how do I set it up",Hardware setup,hw_ethernet,train
+wired internet in my dorm isn't working,Hardware setup,hw_ethernet,train
+I live in schwab how do I register my xbox,Hardware setup,hw_gsb_residents,train
+jack mcdonald hall resident needs to register a smart tv,Hardware setup,hw_gsb_residents,test
+GSB housing device registration for my playstation,Hardware setup,hw_gsb_residents,train
+the residential network tool doesn't work for me in schwab,Hardware setup,hw_gsb_residents,train
+how do I connect a printer,Hardware setup,hw_printer,train
+my wireless printer won't connect to stanford wifi,Hardware setup,hw_printer,test
+need help adding a printer in my dorm,Hardware setup,hw_printer,train
+can I print to my hp printer from my laptop on campus,Hardware setup,hw_printer,train
+xbox says NAT type strict,Hardware setup,hw_console_nat,train
+can't join multiplayer on my ps5 but it's online,Hardware setup,hw_console_nat,test
+party chat doesn't work on my xbox in the dorm,Hardware setup,hw_console_nat,train
+my switch online works but I can't match with friends,Hardware setup,hw_console_nat,train
+can you help me with my canvas assignment,Outside support,out_scope,train
+what's on the dining hall menu,Outside support,out_scope,test
+can you fix my code for cs106b,Outside support,out_scope,train
+do you do tutoring here,Outside support,out_scope,train
+can you help me choose classes,Outside support,out_scope,train
+my lab laptop owned by the department won't connect,Outside support,out_stanford_owned,train
+the stanford owned computer from my job needs software,Outside support,out_stanford_owned,test
+work laptop from my department has a problem,Outside support,out_stanford_owned,train
+can you fix my research group's computer,Outside support,out_stanford_owned,train
+who do I call when student tech support is closed,Outside support,out_after_hours,train
+it's late at night and my internet is down who can help,Outside support,out_after_hours,test
+is there tech help on the weekend,Outside support,out_after_hours,train
+urgent wifi issue after hours,Outside support,out_after_hours,train
+my smart plug needs a wifi password and stanford doesn't have one,Outside support,out_home_network_device,train
+can I buy my own router for my room,Outside support,out_home_network_device,test
+my security camera only works on home wifi,Outside support,out_home_network_device,train
+my device says it needs a 2.4ghz home network,Outside support,out_home_network_device,train
+can I set up my own wifi network in the dorm,Outside support,out_home_network_device,train
+my instagram account was hacked can you recover it,Outside support,out_personal_accounts,train
+I'm locked out of my personal gmail,Outside support,out_personal_accounts,test
+someone got into my steam account,Outside support,out_personal_accounts,train
+can you reset my tiktok password,Outside support,out_personal_accounts,train
+my snapchat got hacked,Outside support,out_personal_accounts,train
+can you repair my broken phone screen,Outside support,out_hardware_repair,train
+my laptop battery won't charge anymore,Outside support,out_hardware_repair,test
+I spilled water on my macbook,Outside support,out_hardware_repair,train
+my laptop screen is cracked can you fix it,Outside support,out_hardware_repair,train
+can I borrow a laptop while mine is being repaired,Outside support,out_hardware_repair,train
