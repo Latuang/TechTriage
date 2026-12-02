@@ -1,8 +1,406 @@
 [
-  {"id":"demo_wifi_1","title":"DEMO: Wi-Fi sign-in checklist","category":"Wi-Fi","url":"","text":"Confirm the device Wi-Fi is enabled. Check that it is connected to the intended network. Forget the network, reconnect, and check the account sign-in flow. If connectivity still fails, contact support.","steps":["Check that Wi-Fi is enabled.","Verify the selected network.","Forget and reconnect to the network.","If it still fails, escalate to a support lead."]},
-  {"id":"demo_wifi_2","title":"DEMO: No internet after connection","category":"Wi-Fi","url":"","text":"A laptop can show connected but lack internet. Restart the wireless connection and verify whether the issue affects other devices. Ask a support lead if it persists.","steps":["Toggle Wi-Fi off and on.","Check whether another device has working internet.","Escalate if the connection continues to fail."]},
-  {"id":"demo_device_1","title":"DEMO: Game console network setup","category":"Hardware setup","url":"","text":"Some game consoles require device registration or a supported network setup. Verify official registration requirements and the device hardware address using current IT documentation. Escalate if unsure.","steps":["Check the official network instructions for game consoles.","Locate the console's network hardware address if requested by official instructions.","Follow the documented registration procedure.","Escalate if the console still cannot connect."]},
-  {"id":"demo_device_2","title":"DEMO: Smart speaker setup","category":"Hardware setup","url":"","text":"Smart speakers may have wireless-network limitations. Check the supported device policy and official onboarding instructions. Do not tell students to purchase routers without checking policy.","steps":["Check the device model and supported-network policy.","Follow approved onboarding instructions.","Escalate unsupported devices to a lead."]},
-  {"id":"demo_device_3","title":"DEMO: Printer connection","category":"Hardware setup","url":"","text":"Printers may need wireless or USB setup. Consult current departmental instructions. Do not assume every printer supports the same connection type.","steps":["Confirm the printer model and connection method.","Check current approved printer setup documentation.","Escalate if the device is unsupported."]},
-  {"id":"demo_other_1","title":"DEMO: Scope and escalation","category":"Outside support","url":"","text":"For requests outside support scope, explain the limitation and refer the student to the appropriate support lead. Never invent a guaranteed fix.","steps":["Explain that the issue may be outside the team's support scope.","Ask a support lead for an approved referral."]}
+  {
+    "id": "wifi_which_network",
+    "title": "Which Stanford Wi-Fi network should a student use?",
+    "category": "Wi-Fi",
+    "source": "UIT Wireless Network Services",
+    "url": "https://uit.stanford.edu/service/wirelessnet",
+    "source_type": "official",
+    "text": "Campus and the residences broadcast three networks: Stanford, eduroam, and Stanford Visitor. Students should use Stanford or eduroam. Stanford needs the device to be registered once through browser prompts. eduroam signs in with a SUNet ID or a Cardinal Key. Stanford Visitor is a slow guest network for visitors, capped at about 8 Mbps, with limited services and no access to Stanford-only resources like library databases.",
+    "steps": [
+      "Ask which network the device is joined to.",
+      "If it is on Stanford Visitor, move it to Stanford or eduroam.",
+      "For Stanford, open a browser and finish the registration prompts.",
+      "For eduroam, sign in as SUNetID@stanford.edu with the SUNet password, or use Cardinal Key."
+    ]
+  },
+  {
+    "id": "wifi_register_stanford",
+    "title": "Register a laptop, phone, or tablet on the Stanford network",
+    "category": "Wi-Fi",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "Every device on the Stanford Wi-Fi network has to be registered first. Students join the Stanford network while on campus, open a web browser, and the self-registration page appears. They pick the network registration option and enter device and campus location details. If the registration page never appears, opening any regular website in the browser usually brings it up.",
+    "steps": [
+      "Join the Stanford Wi-Fi network while on campus.",
+      "Open a web browser and load any website to bring up the registration page.",
+      "Choose network registration and enter the device and residence details.",
+      "Wait for the success message, then reconnect to Stanford."
+    ]
+  },
+  {
+    "id": "wifi_eduroam",
+    "title": "Connect to eduroam with a SUNet ID or Cardinal Key",
+    "category": "Wi-Fi",
+    "source": "UIT eduroam Wireless Access",
+    "url": "https://uit.stanford.edu/service/wirelessnet/eduroam",
+    "source_type": "official",
+    "text": "eduroam is an encrypted network for Stanford students, faculty, staff, and visitors from other schools. Select eduroam and sign in. Devices with a Cardinal Key issued after January 2021 connect automatically. Otherwise the username must be the full SUNetID@stanford.edu, not just the SUNet ID, plus the SUNet password. eduroam also works at other universities that participate.",
+    "steps": [
+      "Select eduroam from the list of networks.",
+      "Enter the username as SUNetID@stanford.edu, with the full domain.",
+      "Enter the SUNet password, or let Cardinal Key connect automatically.",
+      "Accept the certificate if the device asks."
+    ]
+  },
+  {
+    "id": "wifi_eduroam_certificate",
+    "title": "eduroam certificate prompts and Android connection problems",
+    "category": "Wi-Fi",
+    "source": "UIT eduroam Wireless Access",
+    "url": "https://uit.stanford.edu/service/wirelessnet/eduroam",
+    "source_type": "official",
+    "text": "eduroam uses a security certificate. When the server certificate is upgraded, devices may show a certificate warning or keep failing to sign in. The certificate to trust is radius-cert.stanford.edu. Android 11 and newer changed how devices trust networks like eduroam, so older saved settings can stop working and the network needs to be set up again with the Android-specific steps on the UIT page.",
+    "steps": [
+      "Check that the certificate shown is radius-cert.stanford.edu, then trust it.",
+      "On Android 11 or newer, forget eduroam and set it up again using the UIT Android steps.",
+      "Re-enter the username as SUNetID@stanford.edu.",
+      "If it still fails, submit a Help request to UIT."
+    ]
+  },
+  {
+    "id": "wifi_private_address",
+    "title": "Turn off private or random Wi-Fi address for the Stanford network",
+    "category": "Wi-Fi",
+    "source": "Stanford Network Self-Registration: MAC randomization",
+    "url": "https://snsr.stanford.edu/snsr/macRandomization",
+    "source_type": "official",
+    "text": "Stanford registers devices by their hardware address. Newer phones and computers use a private or random Wi-Fi address, so the network may stop recognizing a device that was already registered, and it keeps asking to register again. Turn the feature off for the Stanford network only. On iPhone or iPad: Settings, Wi-Fi, tap the info button next to Stanford, turn off Private Wi-Fi Address. On Mac: System Settings, Network, Wi-Fi, Details next to Stanford, turn off Private Wi-Fi Address. On Android: Wi-Fi settings, gear next to Stanford, Advanced, Privacy, choose Use device MAC. On Windows: Wi-Fi settings, Manage known networks, Stanford, Properties, set Random hardware addresses to Off.",
+    "steps": [
+      "Open the Wi-Fi settings for the Stanford network on the device.",
+      "Turn off the private or random hardware address for Stanford only.",
+      "Forget and rejoin Stanford.",
+      "Register again if the registration page appears."
+    ]
+  },
+  {
+    "id": "wifi_forget_rejoin",
+    "title": "Forget the network, rejoin, and set the default network",
+    "category": "Wi-Fi",
+    "source": "UIT: How to Change Your Default Wireless Network",
+    "url": "https://uit.stanford.edu/service/wirelessnet/change",
+    "source_type": "official",
+    "text": "Devices remember the network they first registered on and keep choosing it. If a device keeps joining Stanford Visitor or an old network, forget that network and rejoin Stanford or eduroam. On a Mac, drag the preferred network to the top of the list in the Wi-Fi settings. On Windows, select the network and check Connect automatically, which moves it up the priority list. Forgetting and rejoining also clears out bad saved settings after a password change.",
+    "steps": [
+      "Open the device's saved Wi-Fi networks.",
+      "Forget Stanford Visitor and any old network names.",
+      "Rejoin Stanford or eduroam.",
+      "Move the right network to the top of the list, or check Connect automatically."
+    ]
+  },
+  {
+    "id": "wifi_visitor_slow",
+    "title": "Stuck on Stanford Visitor: slow internet and blocked library sites",
+    "category": "Wi-Fi",
+    "source": "Stanford Visitor landing page",
+    "url": "https://snsr.stanford.edu/landing.html",
+    "source_type": "official",
+    "text": "Stanford Visitor is limited to about 8 Mbps up and down, sessions end after a while, and it cannot reach Stanford IP-restricted resources such as library databases and journals. Students who see slow speeds, sessions that time out, or blocked journal sites are often on Stanford Visitor by mistake. They should switch to Stanford or eduroam.",
+    "steps": [
+      "Check whether the device is on Stanford Visitor.",
+      "Forget Stanford Visitor.",
+      "Join Stanford and register, or join eduroam.",
+      "Test speed and library access again."
+    ]
+  },
+  {
+    "id": "wifi_stopped_working",
+    "title": "Device used to connect but stopped working",
+    "category": "Wi-Fi",
+    "source": "Tech Resources: WiFi Problem Solver",
+    "url": "https://techsource-helpguides.stanford.edu/kb/guide/en/wifi-problem-solver-og3Lmex8v0/Steps/2596287?lang=en",
+    "source_type": "official",
+    "text": "When a device that worked before no longer connects at all, the most common causes are a private Wi-Fi address that changed, a registration that no longer matches the device, or saved network settings that went bad after a password change or software update. Check the private address setting, forget the network and rejoin, and register again if the registration page shows up. If several devices in the same building fail at once, the problem is likely the building network, so escalate it.",
+    "steps": [
+      "Turn off the private Wi-Fi address for Stanford.",
+      "Forget the network and rejoin it.",
+      "Register again if prompted.",
+      "Restart the device.",
+      "If other devices in the same building also fail, escalate to a lead."
+    ]
+  },
+  {
+    "id": "wifi_slow_dropping",
+    "title": "Wi-Fi is slow or keeps dropping",
+    "category": "Wi-Fi",
+    "source": "UIT Wireless Network Services FAQ",
+    "url": "https://uit.stanford.edu/service/wirelessnet",
+    "source_type": "official",
+    "text": "On Stanford or eduroam, devices usually get between about 20 and 400 Mbps depending on how new the device and its Wi-Fi hardware are. Much slower speeds often mean the device is on Stanford Visitor, is far from an access point, or has old drivers. Check the network name, move closer to an access point, update the operating system, and restart Wi-Fi. If slow speeds affect many students in one area, the access point may need service from UIT.",
+    "steps": [
+      "Confirm the device is on Stanford or eduroam, not Stanford Visitor.",
+      "Run a speed test near the router or access point.",
+      "Update the operating system and Wi-Fi drivers, then restart.",
+      "If many people in one area are affected, report it to UIT with the building and room."
+    ]
+  },
+  {
+    "id": "wifi_linux",
+    "title": "Linux laptops must use eduroam",
+    "category": "Wi-Fi",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "Linux computers should connect with eduroam instead of the Stanford network registration flow. Set up eduroam with the username SUNetID@stanford.edu and the SUNet password, using the settings in the Stanford knowledge base article for Linux linked from The Hub page.",
+    "steps": [
+      "Select eduroam on the Linux laptop.",
+      "Use SUNetID@stanford.edu and the SUNet password.",
+      "Follow the Stanford eduroam article for Linux settings linked from The Hub.",
+      "Escalate if the network manager still rejects the login."
+    ]
+  },
+  {
+    "id": "wifi_guest_access",
+    "title": "Wi-Fi for visiting family, friends, or event guests",
+    "category": "Wi-Fi",
+    "source": "UIT: Wireless Access for Stanford Visitors",
+    "url": "https://uit.stanford.edu/service/wirelessnet/access",
+    "source_type": "official",
+    "text": "Visitors can join Stanford Visitor right away by accepting the splash page, but it is slow and time-limited. For better access, a Stanford student, faculty, or staff member can sponsor a guest account at wirelessguest.stanford.edu by choosing a username and password. The guest then joins the Stanford network, not Stanford Visitor, and signs in on the WebLogin page that appears in the browser. Visitors from other universities can use eduroam with their home school login.",
+    "steps": [
+      "For a quick connection, have the guest join Stanford Visitor and accept the splash page.",
+      "For better access, sponsor a guest account at wirelessguest.stanford.edu.",
+      "Have the guest join Stanford and sign in with the guest username and password.",
+      "Visitors from other universities can use eduroam with their home login."
+    ]
+  },
+  {
+    "id": "wifi_registration_errors",
+    "title": "Registration errors: non-routable IP address or device not approved",
+    "category": "Wi-Fi",
+    "source": "Tech Resources: Network Registration Problem Solver",
+    "url": "https://techsource-helpguides.stanford.edu/kb/guide/en/network-registration-problem-solver-ElQ5TY3RGr/Steps/2586784",
+    "source_type": "official",
+    "text": "Two common registration errors are non-routable IP address and device not approved. Both usually mean the device's registration does not match what the network sees. Open the Network Registration Problem Solver and follow the guide for the exact error. Check for a private Wi-Fi address first, since a changed address is a frequent cause. If the error continues after registering again, escalate it, because it may need a change on the registration record.",
+    "steps": [
+      "Write down the exact error message.",
+      "Turn off the private Wi-Fi address for Stanford.",
+      "Open the Network Registration Problem Solver and follow the guide for that error.",
+      "If the error continues, escalate to a lead or UIT."
+    ]
+  },
+  {
+    "id": "wifi_off_campus",
+    "title": "Reaching Stanford-only resources from off campus",
+    "category": "Wi-Fi",
+    "source": "UIT: Connect to the Network",
+    "url": "https://uit.stanford.edu/guide/connecting-to-network",
+    "source_type": "official",
+    "text": "Some Stanford resources only work from the Stanford network. Off campus, students need the Stanford VPN to reach them. The same is true when using eduroam at another university: if a resource needs VPN off campus, it also needs VPN there.",
+    "steps": [
+      "Confirm the student is off campus or on another school's network.",
+      "Install and connect the Stanford VPN.",
+      "Try the resource again.",
+      "If VPN will not connect, escalate to UIT."
+    ]
+  },
+  {
+    "id": "hw_console_register",
+    "title": "Register a game console on the residential network",
+    "category": "Hardware setup",
+    "source": "Tech Resources: Register a device without a browser",
+    "url": "https://techsource-helpguides.stanford.edu/kb/guide/en/register-a-device-without-a-browser-Tv1w1G3RQ9/Steps/2562056",
+    "source_type": "official",
+    "text": "Game consoles like Xbox, PlayStation, and Nintendo Switch cannot show the browser registration page, so they must be registered by hand. Students living on campus use the Residential Network Tool at rnt.stanford.edu from a phone or computer that is already registered and on the Stanford network. They need the console's hardware address, also called the MAC address. After registering, the console joins the Stanford network. A console that says connected but cannot load anything is usually not registered yet, or was registered with the wrong address.",
+    "steps": [
+      "Find the console's wireless or wired hardware address in its network settings.",
+      "On a registered phone or laptop on Stanford, open rnt.stanford.edu.",
+      "Register the console with that hardware address.",
+      "Restart the console and connect it to the Stanford network.",
+      "If it still fails, check that the address matches the connection type, wireless or wired."
+    ]
+  },
+  {
+    "id": "hw_find_mac",
+    "title": "Find the hardware (MAC) address on a console or device",
+    "category": "Hardware setup",
+    "source": "Tech Resources: Register a device without a browser",
+    "url": "https://techsource-helpguides.stanford.edu/kb/guide/en/register-a-device-without-a-browser-Tv1w1G3RQ9/Steps/2562056",
+    "source_type": "official",
+    "text": "A hardware or MAC address is 12 characters made of numbers 0-9 and letters A-F, often shown with colons. Devices have separate addresses for wireless and wired connections, so register the one that matches how the device will connect. The address is in the device's network or system information settings, and is often printed on a label on the device or its box. Exact menu names change with software updates, so check the device's current settings or the maker's support page.",
+    "steps": [
+      "Decide whether the device will connect by Wi-Fi or by cable.",
+      "Open the device's network settings or system information screen.",
+      "Copy the wireless or wired hardware address that matches.",
+      "Check the label on the device or box if the menus do not show it."
+    ]
+  },
+  {
+    "id": "hw_streaming_tv",
+    "title": "Smart TVs and streaming sticks (Roku, Fire TV, Apple TV, Chromecast)",
+    "category": "Hardware setup",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "Smart TVs and streaming devices have no normal web browser, so they are registered like game consoles. Students on campus register the device's hardware address in the Residential Network Tool from a phone or laptop, then connect the device to the Stanford network.",
+    "steps": [
+      "Find the TV or streaming device's wireless hardware address.",
+      "Register it at rnt.stanford.edu from a registered phone or laptop.",
+      "Connect the device to Stanford and restart it.",
+      "Escalate if the device still cannot connect after registration."
+    ]
+  },
+  {
+    "id": "hw_smart_speaker",
+    "title": "Smart speakers and smart home devices (Alexa, Google Home)",
+    "category": "Hardware setup",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "Smart speakers and other smart home devices have no browser, so register their hardware address in the Residential Network Tool like a game console. The maker's setup app usually shows the device's MAC address during setup. Some smart home features expect a private home network where the phone and the device can find each other directly. Those features may not work on a large campus network even after registration. Do not promise that they will.",
+    "steps": [
+      "Start setup in the device's app and note the hardware address it shows.",
+      "Register that address at rnt.stanford.edu.",
+      "Finish setup on the Stanford network.",
+      "If the app cannot find the device or features need a home network, use the outside-support guidance and escalate."
+    ]
+  },
+  {
+    "id": "hw_ethernet",
+    "title": "Wired Ethernet in the residences and USB Ethernet adapters",
+    "category": "Hardware setup",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "In the residences, students can plug a computer into the room's network port with an Ethernet cable and follow the browser prompts. A computer without an Ethernet port needs an adapter, and the adapter has its own hardware address. Register the computer over Stanford Wi-Fi first, then register the adapter in the Residential Network Tool. Wired connections are a good option for consoles that have trouble on Wi-Fi.",
+    "steps": [
+      "Plug the device into the room's network port with an Ethernet cable.",
+      "For a computer, follow the browser registration prompts.",
+      "For a USB or USB-C adapter, register the computer on Wi-Fi first, then register the adapter at rnt.stanford.edu.",
+      "For a console, register its wired hardware address."
+    ]
+  },
+  {
+    "id": "hw_gsb_residents",
+    "title": "Schwab and Jack McDonald Hall residents use a separate form",
+    "category": "Hardware setup",
+    "source": "The Hub: Connect to Network",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "official",
+    "text": "Students living in Schwab Residential Center or Jack McDonald Hall (GSB housing) do not use the Residential Network Tool for browserless devices. They submit the GSB Device Registration Form linked from The Hub's Connect to Network page instead.",
+    "steps": [
+      "Confirm the student lives in Schwab or Jack McDonald Hall.",
+      "Send them to the GSB Device Registration Form linked from The Hub.",
+      "Have them include the device's hardware address.",
+      "Escalate if the device still is not working after the form is processed."
+    ]
+  },
+  {
+    "id": "hw_printer",
+    "title": "Personal printers in the residences",
+    "category": "Hardware setup",
+    "source": "TechTriage staff note (confirm with lead)",
+    "url": "https://thehub.stanford.edu/connect-network",
+    "source_type": "staff_note",
+    "text": "Wireless printers have no browser and are treated like other browserless devices: they need their hardware address registered in the Residential Network Tool before they can join the Stanford network. A USB connection directly to the laptop is often the simplest option and needs no registration. Printing to the printer from a phone may not work on a campus network for the same reason as smart home devices.",
+    "steps": [
+      "Suggest a direct USB connection first if the student only prints from one laptop.",
+      "For Wi-Fi printing, find the printer's wireless hardware address.",
+      "Register it at rnt.stanford.edu and connect the printer to Stanford.",
+      "Escalate if the laptop cannot find the printer after registration."
+    ]
+  },
+  {
+    "id": "hw_console_nat",
+    "title": "Console is online but multiplayer, party chat, or NAT type fails",
+    "category": "Hardware setup",
+    "source": "TechTriage staff note (confirm with lead)",
+    "url": "https://thehub.stanford.edu/get-technical-support",
+    "source_type": "staff_note",
+    "text": "If a registered console can load the store and updates but multiplayer, voice chat, or the NAT type test fails, registration is already working. These limits come from how the campus network is managed, and desk staff cannot change them. Try a wired connection, restart the console, and check the game's own server status. If it still fails, explain the limitation and escalate to a lead rather than promising a fix.",
+    "steps": [
+      "Confirm the console can load the store or updates, so registration works.",
+      "Try a wired connection and restart the console.",
+      "Check the game or console service status page.",
+      "Explain that desk staff cannot change network settings like NAT, and escalate to a lead."
+    ]
+  },
+  {
+    "id": "out_scope",
+    "title": "What Student Technical Support covers and what it does not",
+    "category": "Outside support",
+    "source": "The Hub: Get Technical Support",
+    "url": "https://thehub.stanford.edu/get-technical-support",
+    "source_type": "official",
+    "text": "Student Technical Support helps students with personal computers and with network registration for computers and other personal networked devices. Requests outside that, such as repairs, personal accounts on outside services, or another team's systems, should be referred elsewhere. Explain the limitation kindly, point the student to the right place, and never invent a guaranteed fix.",
+    "steps": [
+      "Check whether the request is about a personal computer or network registration.",
+      "If not, explain that it is outside what the desk supports.",
+      "Point the student to the right team or service.",
+      "Ask a lead if unsure where to refer them."
+    ]
+  },
+  {
+    "id": "out_stanford_owned",
+    "title": "Stanford-owned laptops and devices go to the department's IT team",
+    "category": "Outside support",
+    "source": "The Hub: Student Technical Support",
+    "url": "https://thehub.stanford.edu/get-technical-support",
+    "source_type": "official",
+    "text": "Student Technical Support helps with students' personal devices. Laptops and devices owned by Stanford, such as a lab or department laptop, are supported by that unit's own IT team, and changes to them should come from that team.",
+    "steps": [
+      "Ask whether the device belongs to the student or to a Stanford lab or department.",
+      "If Stanford owns it, refer the student to that department's IT support.",
+      "Do not change settings on Stanford-owned devices at the desk."
+    ]
+  },
+  {
+    "id": "out_after_hours",
+    "title": "Urgent problems outside Student Technical Support hours",
+    "category": "Outside support",
+    "source": "UIT: Tech Tips and Resources for Incoming Students",
+    "url": "https://uit.stanford.edu/news/tech-tips-and-resources-incoming-students",
+    "source_type": "official",
+    "text": "For urgent issues outside Student Technical Support hours, students can contact the UIT Service Desk by submitting a help ticket or calling 650-725-4357 (5-HELP). Student Technical Support itself can be reached at 650-723-9204, by appointment, or by ticket during support hours.",
+    "steps": [
+      "Check whether Student Technical Support is open.",
+      "For urgent issues after hours, refer the student to the UIT Service Desk at 650-725-4357.",
+      "For non-urgent issues, have them book an appointment or submit a ticket."
+    ]
+  },
+  {
+    "id": "out_home_network_device",
+    "title": "Devices that need a private home network",
+    "category": "Outside support",
+    "source": "TechTriage staff note (confirm with lead)",
+    "url": "https://thehub.stanford.edu/get-technical-support",
+    "source_type": "staff_note",
+    "text": "Some devices only work on a home-style network with a simple Wi-Fi password, or need to talk directly to a phone on the same network. These include some smart plugs, cameras, speakers, and casting features. Even after registration they may not work on the campus network. Desk staff should explain the limitation and escalate to a lead about options. Do not tell students to buy or install a personal router without checking current residence policy with a lead.",
+    "steps": [
+      "Confirm the device is registered and still cannot finish setup.",
+      "Check the maker's requirements for a home network.",
+      "Explain that the campus network may not support it.",
+      "Escalate to a lead about options; do not recommend a personal router without lead approval."
+    ]
+  },
+  {
+    "id": "out_personal_accounts",
+    "title": "Hacked or locked personal accounts (Instagram, Gmail, gaming accounts)",
+    "category": "Outside support",
+    "source": "The Hub: Get Technical Support",
+    "url": "https://thehub.stanford.edu/get-technical-support",
+    "source_type": "official",
+    "text": "Accounts on outside services, like social media, personal email, or gaming accounts, can only be recovered through that company's own account recovery process. Desk staff cannot access or reset them. Point the student to the service's official recovery page. If a Stanford account such as the SUNet ID may be compromised, escalate it right away.",
+    "steps": [
+      "Confirm whether the account is personal or a Stanford account.",
+      "For a personal account, send the student to the company's official account recovery page.",
+      "Never ask for or type in the student's password.",
+      "If a SUNet account may be compromised, escalate to a lead or UIT immediately."
+    ]
+  },
+  {
+    "id": "out_hardware_repair",
+    "title": "Broken screens, batteries, and other hardware repairs",
+    "category": "Outside support",
+    "source": "The Hub: Computer FAQs",
+    "url": "https://thehub.stanford.edu/find-software-and-computers/computer-faqs",
+    "source_type": "official",
+    "text": "Physical repairs like cracked screens, dead batteries, or liquid damage are outside desk support and go to the device maker or an authorized repair shop. While a laptop is being repaired, students can borrow macOS and Windows laptops from The Hub at Lathrop, or use virtual desktops at virtualdesktop.stanford.edu.",
+    "steps": [
+      "Explain that hardware repair is outside desk support.",
+      "Refer the student to the maker or an authorized repair shop.",
+      "Mention loaner laptops at The Hub and virtualdesktop.stanford.edu in the meantime."
+    ]
+  }
 ]

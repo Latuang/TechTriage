@@ -1,0 +1,248 @@
+{
+  "n_train": 102,
+  "n_test": 33,
+  "n_articles": 27,
+  "config": {
+    "route_min_confidence": 0.9,
+    "bm25_min": 2.45,
+    "semantic_min": 0.3
+  },
+  "classifier": {
+    "accuracy": 0.8181818181818182,
+    "majority_class": "Wi-Fi",
+    "majority_baseline": 0.5454545454545454,
+    "confusion": {
+      "Hardware setup -> Hardware setup": 9,
+      "Outside support -> Hardware setup": 1,
+      "Outside support -> Outside support": 2,
+      "Outside support -> Wi-Fi": 3,
+      "Wi-Fi -> Hardware setup": 1,
+      "Wi-Fi -> Outside support": 1,
+      "Wi-Fi -> Wi-Fi": 16
+    }
+  },
+  "retrieval": {
+    "BM25 (all articles)": {
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.8484848484848485,
+      "false_escalation_rate": 0.0,
+      "misses": [
+        {
+          "question": "got a new macbook how do I get it online in my dorm",
+          "expected": "wifi_register_stanford",
+          "got": [
+            "hw_console_nat",
+            "wifi_slow_dropping",
+            "wifi_which_network"
+          ]
+        },
+        {
+          "question": "can I use eduroam when I visit another university",
+          "expected": "wifi_eduroam",
+          "got": [
+            "wifi_off_campus",
+            "wifi_eduroam_certificate",
+            "out_scope"
+          ]
+        },
+        {
+          "question": "internet is really laggy on eduroam",
+          "expected": "wifi_slow_dropping",
+          "got": [
+            "wifi_visitor_slow",
+            "wifi_linux",
+            "wifi_eduroam"
+          ]
+        },
+        {
+          "question": "my echo dot won't connect to wifi",
+          "expected": "hw_smart_speaker",
+          "got": [
+            "wifi_forget_rejoin",
+            "wifi_stopped_working",
+            "hw_find_mac"
+          ]
+        },
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "hw_gsb_residents",
+            "hw_find_mac",
+            "wifi_which_network"
+          ]
+        }
+      ]
+    },
+    "BM25 + classifier routing": {
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.8484848484848485,
+      "false_escalation_rate": 0.06060606060606061,
+      "misses": [
+        {
+          "question": "got a new macbook how do I get it online in my dorm",
+          "expected": "wifi_register_stanford",
+          "got": [
+            "hw_console_nat",
+            "wifi_slow_dropping",
+            "wifi_which_network"
+          ]
+        },
+        {
+          "question": "can I use eduroam when I visit another university",
+          "expected": "wifi_eduroam",
+          "got": [
+            "wifi_off_campus",
+            "wifi_eduroam_certificate",
+            "wifi_linux"
+          ]
+        },
+        {
+          "question": "internet is really laggy on eduroam",
+          "expected": "wifi_slow_dropping",
+          "got": [
+            "wifi_visitor_slow",
+            "wifi_linux",
+            "wifi_eduroam"
+          ]
+        },
+        {
+          "question": "my echo dot won't connect to wifi",
+          "expected": "hw_smart_speaker",
+          "got": [
+            "wifi_forget_rejoin",
+            "wifi_stopped_working",
+            "hw_find_mac"
+          ]
+        },
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "hw_gsb_residents",
+            "hw_find_mac",
+            "wifi_which_network"
+          ]
+        }
+      ]
+    },
+    "Embedding (all articles)": {
+      "recall@1": 0.7575757575757576,
+      "recall@3": 0.9696969696969697,
+      "false_escalation_rate": 0.0,
+      "misses": [
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "wifi_guest_access",
+            "hw_gsb_residents",
+            "hw_smart_speaker"
+          ]
+        }
+      ]
+    },
+    "Embedding + classifier routing": {
+      "recall@1": 0.7575757575757576,
+      "recall@3": 0.9696969696969697,
+      "false_escalation_rate": 0.030303030303030304,
+      "misses": [
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "wifi_guest_access",
+            "hw_gsb_residents",
+            "hw_smart_speaker"
+          ]
+        }
+      ]
+    },
+    "Hybrid (all articles)": {
+      "recall@1": 0.7878787878787878,
+      "recall@3": 0.8787878787878788,
+      "false_escalation_rate": 0.0,
+      "misses": [
+        {
+          "question": "can I use eduroam when I visit another university",
+          "expected": "wifi_eduroam",
+          "got": [
+            "wifi_off_campus",
+            "wifi_eduroam_certificate",
+            "wifi_linux"
+          ]
+        },
+        {
+          "question": "internet is really laggy on eduroam",
+          "expected": "wifi_slow_dropping",
+          "got": [
+            "wifi_visitor_slow",
+            "wifi_eduroam_certificate",
+            "wifi_which_network"
+          ]
+        },
+        {
+          "question": "my echo dot won't connect to wifi",
+          "expected": "hw_smart_speaker",
+          "got": [
+            "hw_find_mac",
+            "wifi_stopped_working",
+            "wifi_forget_rejoin"
+          ]
+        },
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "hw_gsb_residents",
+            "wifi_which_network",
+            "hw_find_mac"
+          ]
+        }
+      ]
+    },
+    "Hybrid + classifier routing": {
+      "recall@1": 0.7878787878787878,
+      "recall@3": 0.8787878787878788,
+      "false_escalation_rate": 0.030303030303030304,
+      "misses": [
+        {
+          "question": "can I use eduroam when I visit another university",
+          "expected": "wifi_eduroam",
+          "got": [
+            "wifi_off_campus",
+            "wifi_linux",
+            "wifi_eduroam_certificate"
+          ]
+        },
+        {
+          "question": "internet is really laggy on eduroam",
+          "expected": "wifi_slow_dropping",
+          "got": [
+            "wifi_visitor_slow",
+            "wifi_eduroam_certificate",
+            "wifi_which_network"
+          ]
+        },
+        {
+          "question": "my echo dot won't connect to wifi",
+          "expected": "hw_smart_speaker",
+          "got": [
+            "hw_find_mac",
+            "wifi_stopped_working",
+            "wifi_forget_rejoin"
+          ]
+        },
+        {
+          "question": "what's on the dining hall menu",
+          "expected": "out_scope",
+          "got": [
+            "hw_gsb_residents",
+            "wifi_which_network",
+            "hw_find_mac"
+          ]
+        }
+      ]
+    }
+  }
+}
